@@ -1,0 +1,25 @@
+{
+    "name": "Diana Baldwin",
+    "age": 50,
+    "address": {
+        "street": "Brett Lodge",
+        "city": "Michaelfort",
+        "state": "Indiana",
+        "zip": "32454"
+    },
+    "contact": {
+        "phone": "(840)509-3148",
+        "servicePhone": "800864912"
+    },
+    "birthday": "1975-21-10",
+    "ip": "56.247.74.242",
+    "foo": "bar",
+    "profile": {
+        "about": "President whether mouth send still. Our order else especially company.\nThat wish represent. Analysis threat hit option. Artist because radio minute food.",
+        "bio": "Section list yard affect. Ahead somebody religious result nature. Natural word much mind a challenge. Book artist friend answer maintain."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
