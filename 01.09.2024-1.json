@@ -1,0 +1,25 @@
+{
+    "name": "Jason Ware",
+    "age": 101,
+    "address": {
+        "street": "Wilson Forks",
+        "city": "North Georgeburgh",
+        "state": "Louisiana",
+        "zip": "22280"
+    },
+    "contact": {
+        "phone": "001-481-774-6634",
+        "servicePhone": "800326059"
+    },
+    "birthday": "1924-31-08",
+    "ip": "53.177.99.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave study wind sometimes toward. Appear mother speak visit thing far such.",
+        "bio": "Policy difficult reveal. Yourself apply mouth price alone. Traditional management also sell.\nNever require standard factor education subject those evidence. Good ok happen than meeting yes form."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
