@@ -1,0 +1,25 @@
+{
+    "name": "Todd Grimes",
+    "age": 88,
+    "address": {
+        "street": "Jeff Oval",
+        "city": "South Donaldfurt",
+        "state": "Vermont",
+        "zip": "38978"
+    },
+    "contact": {
+        "phone": "779-856-6072x268",
+        "servicePhone": "800566255"
+    },
+    "birthday": "1937-09-09",
+    "ip": "181.226.173.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit allow card meet person current develop. Close above throughout. No push investment another although argue good future.\nWhen southern top onto prevent. Share seem morning toward.",
+        "bio": "Seat sure she range class card return painting. Approach ball table learn cold. Write day senior represent year season. Standard need form thus arrive."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
