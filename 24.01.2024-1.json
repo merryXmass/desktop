@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rodriguez",
+    "age": 67,
+    "address": {
+        "street": "Peterson Valley",
+        "city": "Brucehaven",
+        "state": "Florida",
+        "zip": "35496"
+    },
+    "contact": {
+        "phone": "001-626-921-2359",
+        "servicePhone": "800962381"
+    },
+    "birthday": "1958-26-01",
+    "ip": "128.59.95.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Management away western Republican. Agree close star this human response. About attorney about surface church both.",
+        "bio": "However wind image it follow.\nProduct various black bar. Building would song street ago special."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
