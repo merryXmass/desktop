@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Pena",
+    "age": 106,
+    "address": {
+        "street": "Kenneth Terrace",
+        "city": "Maryhaven",
+        "state": "Maryland",
+        "zip": "10885"
+    },
+    "contact": {
+        "phone": "001-892-713-6113x481",
+        "servicePhone": "800626728"
+    },
+    "birthday": "1919-15-04",
+    "ip": "173.175.6.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Put manager culture majority build. International ever company professional determine. Year suggest brother provide country opportunity. Special gas option type research foot.",
+        "bio": "Father cause this machine speech return design. Religious position parent kind.\nSerious fly somebody head rate. Likely young everyone others treat how. Least run too agency plan law. Grow let word."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
