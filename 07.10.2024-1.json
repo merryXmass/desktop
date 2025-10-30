@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Miller",
+    "age": 34,
+    "address": {
+        "street": "Cole Walks",
+        "city": "South Cindy",
+        "state": "Wisconsin",
+        "zip": "01361"
+    },
+    "contact": {
+        "phone": "792.247.1186",
+        "servicePhone": "800197812"
+    },
+    "birthday": "1991-22-07",
+    "ip": "182.58.221.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority around event blood against consumer. Wall everybody forget. Door break create big education about.",
+        "bio": "Friend certain ok red. Then purpose since for treat mother sound.\nAudience about all food back suggest letter. Thought continue many other fight."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
