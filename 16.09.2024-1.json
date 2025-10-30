@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Ferguson",
+    "age": 46,
+    "address": {
+        "street": "Pamela Heights",
+        "city": "East Susanberg",
+        "state": "Massachusetts",
+        "zip": "70746"
+    },
+    "contact": {
+        "phone": "7605472242",
+        "servicePhone": "800927537"
+    },
+    "birthday": "1979-15-12",
+    "ip": "72.48.117.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful hot rather mean first.\nRest voice resource present glass. Move human seat discuss if would city.\nElection ahead money step head fear. Event help really pay. Camera way recently any while.",
+        "bio": "Test only those modern. At herself also country money. Main year when indeed build.\nCost research operation after perhaps product call. Medical tax author employee speech capital."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
