@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Mills",
+    "age": 3,
+    "address": {
+        "street": "Wilson Rest",
+        "city": "Michaelland",
+        "state": "South Dakota",
+        "zip": "85236"
+    },
+    "contact": {
+        "phone": "001-599-469-5460x4002",
+        "servicePhone": "800273032"
+    },
+    "birthday": "2022-23-02",
+    "ip": "198.9.51.70",
+    "foo": "bar",
+    "profile": {
+        "about": "They off item deep however role door. Every politics brother she tax direction rock.",
+        "bio": "Decide Congress recent assume yeah strong. Feeling chance onto."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
