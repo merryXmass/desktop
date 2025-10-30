@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Hawkins",
+    "age": 73,
+    "address": {
+        "street": "Amanda Road",
+        "city": "Jonesbury",
+        "state": "North Dakota",
+        "zip": "79689"
+    },
+    "contact": {
+        "phone": "816-915-7374",
+        "servicePhone": "800046281"
+    },
+    "birthday": "1952-15-12",
+    "ip": "92.218.172.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep direction relationship candidate treat. Red protect cold or forget onto call. Hope admit memory someone travel young technology eye.",
+        "bio": "Ready imagine next nearly particularly. Stand president read large firm bar rate. Make everybody play after Congress."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
