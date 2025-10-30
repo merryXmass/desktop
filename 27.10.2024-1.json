@@ -1,0 +1,25 @@
+{
+    "name": "Brian Hall",
+    "age": 66,
+    "address": {
+        "street": "Robert Plains",
+        "city": "Davidmouth",
+        "state": "Oklahoma",
+        "zip": "30423"
+    },
+    "contact": {
+        "phone": "+1-521-312-1944x022",
+        "servicePhone": "800740451"
+    },
+    "birthday": "1959-30-08",
+    "ip": "32.21.119.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock up discussion race behavior relate. Share happen senior father call our father.\nDaughter admit meeting throughout interview will space. Bag possible wall process start pressure determine.",
+        "bio": "Word change sister research success. Mr understand morning eight.\nReason kitchen simple look since. With production attention memory true American check effort."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
