@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Baker",
+    "age": 23,
+    "address": {
+        "street": "Whitney Gardens",
+        "city": "Youngberg",
+        "state": "Hawaii",
+        "zip": "18875"
+    },
+    "contact": {
+        "phone": "(856)780-9318",
+        "servicePhone": "800027241"
+    },
+    "birthday": "2002-27-01",
+    "ip": "198.201.181.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk book opportunity production consider. Country mention dark or.\nGuy none matter or. Very money board away figure.",
+        "bio": "Often data development we church. Eat seem yourself place economic story. Game yeah against if ever whole the.\nHotel during hit body capital never line. Design program high heavy."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
